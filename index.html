@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Padaria artesanal com pães frescos, bolos caseiros e doces deliciosos. Tradição e qualidade todos os dias.">
+    <meta name="keywords" content="padaria, pães artesanais, bolos, doces, salgados, café">
+    <title>Padaria Artesanal - O sabor que você encontra todos os dias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-icon"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Padaria Artesanal</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#pedidos">Pedidos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>O sabor que você encontra todos os dias</h1>
+            <p>Pães fresquinhos, bolos caseiros e doces irresistíveis feitos com amor e tradição</p>
+            <a href="#cardapio" class="btn-primary">Veja nosso cardápio</a>
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section class="sobre" id="sobre">
+        <h2 class="section-title">Nossa História</h2>
+        <p class="section-subtitle">Tradição e qualidade desde o primeiro dia</p>
+        <div class="sobre-content">
+            <img src="imagens/padoca.png" alt="Interior da padaria" class="sobre-img" loading="lazy">
+            <div class="sobre-text">
+                <h3>Feito com paixão há gerações</h3>
+                <p>Nossa padaria nasceu do sonho de trazer o verdadeiro sabor artesanal para sua mesa. Com receitas tradicionais passadas de geração em geração, trabalhamos todos os dias com ingredientes selecionados e muito carinho.</p>
+                <p>Acreditamos que cada pão, cada bolo e cada doce conta uma história. É por isso que mantemos o compromisso com a qualidade, frescor e aquele gostinho de comida feita em casa que aquece o coração.</p>
+                <p>Seja bem-vindo à nossa família! Estamos aqui para tornar seus dias mais saborosos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="cardapio" id="cardapio">
+        <h2 class="section-title">Nosso Cardápio</h2>
+        <p class="section-subtitle">Delícias fresquinhas feitas todos os dias</p>
+        
+        <div class="categoria-tabs">
+            <button class="tab-btn active" onclick="mostrarCategoria('paes')">Pães</button>
+            <button class="tab-btn" onclick="mostrarCategoria('bolos')">Bolos</button>
+            <button class="tab-btn" onclick="mostrarCategoria('salgados')">Salgados</button>
+            <button class="tab-btn" onclick="mostrarCategoria('doces')">Doces</button>
+            <button class="tab-btn" onclick="mostrarCategoria('cafes')">Cafés</button>
+        </div>
+
+        <!-- PÃES -->
+        <div class="categoria-content active" id="paes">
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="imagens/paofrances.png" alt="Pão Francês" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Pão Francês</h3>
+                        <p>Tradicional, crocante por fora e macio por dentro. Fresquinho várias vezes ao dia.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/paointegral.png" alt="Pão Integral" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Pão Integral</h3>
+                        <p>Opção saudável com grãos integrais e muito sabor para seu café da manhã.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/baguete.png" alt="Baguete" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Baguete Francesa</h3>
+                        <p>Clássico francês com casca crocante e miolo aerado. Perfeita para qualquer refeição.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/pãodequeijo.png" alt="Pão de Queijo" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Pão de Queijo</h3>
+                        <p>Quentinho e sequinho, feito com queijo de verdade. Impossível comer só um!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOLOS -->
+        <div class="categoria-content" id="bolos">
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Bolo de Chocolate" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Bolo de Chocolate</h3>
+                        <p>Fofinho, molhadinho e com cobertura cremosa. Um clássico irresistível.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/bolodcenoura.png" alt="Bolo de Cenoura" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Bolo de Cenoura</h3>
+                        <p>Com cobertura de chocolate derretido. Tradição que nunca sai de moda.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/bolodfuba.png" alt="Bolo de Fubá" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Bolo de Fubá</h3>
+                        <p>Caseiro e quentinho, perfeito para acompanhar seu café da tarde.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/redvelvet.png" alt="Bolo Red Velvet" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Bolo Red Velvet</h3>
+                        <p>Sofisticado e delicioso, com cobertura de cream cheese. Para ocasiões especiais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SALGADOS -->
+        <div class="categoria-content" id="salgados">
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="imagens/coxinha.png" alt="Coxinha" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Coxinha</h3>
+                        <p>Crocante por fora, recheio cremoso de frango por dentro. A favorita dos brasileiros!</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600" alt="Esfiha" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Esfiha</h3>
+                        <p>Aberta ou fechada, com diversos recheios. Tradição árabe que conquistou o Brasil.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/empada.png" alt="Empada" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Empada</h3>
+                        <p>Massa amanteigada com recheios variados. Perfeita para lanches rápidos.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/croasa.png" alt="Croissant" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Croissant</h3>
+                        <p>Folhado e amanteigado, doce ou salgado. Sofisticação no seu café da manhã.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DOCES -->
+        <div class="categoria-content" id="doces">
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="imagens/brideiro.png" alt="Brigadeiro" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Brigadeiro Gourmet</h3>
+                        <p>Diversos sabores, feito com chocolate nobre. Pequenos tesouros de felicidade.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/tortadelimao.png" alt="Torta" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Torta de Limão</h3>
+                        <p>Cremosa, com merengue suíço torrado. Equilibra doçura e acidez perfeitamente.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/brownie.png" alt="Brownie" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Brownie</h3>
+                        <p>Denso e intenso, com pedaços de chocolate. Para os verdadeiros chocólatras.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="imagens/sonho.png" alt="Sonho" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Sonho</h3>
+                        <p>Fofinho e recheado com creme. Uma nuvem de delícia polvilhada com açúcar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CAFÉS -->
+        <div class="categoria-content" id="cafes">
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Café Espresso" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Café Espresso</h3>
+                        <p>Forte e encorpado, feito na hora. Para começar o dia com energia.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600" alt="Cappuccino" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Cappuccino</h3>
+                        <p>Cremoso, com espuma aveludada e toque de canela. Aconchego em uma xícara.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=600" alt="Café com Leite" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Café com Leite</h3>
+                        <p>Clássico brasileiro, equilibrado e reconfortante. Tradição que aquece a alma.</p>
+                    </div>
+                </div>
+                <div class="produto-card">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600" alt="Café Gelado" class="produto-img" loading="lazy">
+                    <div class="produto-info">
+                        <h3>Café Gelado</h3>
+                        <p>Refrescante e saboroso, perfeito para dias quentes. Energia gelada!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PEDIDOS -->
+    <section class="pedidos" id="pedidos">
+        <h2 class="section-title">Faça seu Pedido</h2>
+        <p class="section-subtitle">Envie sua encomenda direto para nosso WhatsApp</p>
+        
+        <form class="form-pedido" id="formPedido">
+            <div class="form-group">
+                <label for="nome">Seu Nome *</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="categoria">Categoria *</label>
+                <select id="categoria" name="categoria" required onchange="atualizarProdutos()">
+                    <option value="">Selecione uma categoria</option>
+                    <option value="Pães">Pães</option>
+                    <option value="Bolos">Bolos</option>
+                    <option value="Salgados">Salgados</option>
+                    <option value="Doces">Doces</option>
+                    <option value="Cafés">Cafés</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="produto">Produto *</label>
+                <select id="produto" name="produto" required>
+                    <option value="">Selecione primeiro uma categoria</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="quantidade">Quantidade *</label>
+                <input type="number" id="quantidade" name="quantidade" min="1" value="1" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="observacoes">Observações</label>
+                <textarea id="observacoes" name="observacoes" placeholder="Alguma informação adicional? (opcional)"></textarea>
+            </div>
+            
+            <button type="submit" class="btn-primary" style="width: 100%;">
+                <i class="fab fa-whatsapp"></i> Enviar Pedido via WhatsApp
+            </button>
+        </form>
+    </section>
+
+    <!-- CONTATO (RODAPÉ) -->
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Padaria Artesanal</h3>
+                <p>Tradição e sabor em cada produto. Venha nos visitar e sentir o aroma de pão fresquinho!</p>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/5511999999999" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Horário de Funcionamento</h3>
+                <p><strong>Segunda a Sexta:</strong><br>06:00 - 20:00</p>
+                <p><strong>Sábados:</strong><br>06:00 - 18:00</p>
+                <p><strong>Domingos:</strong><br>06:00 - 14:00</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Localização</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Rua das Flores, 123<br>Centro - Sua Cidade/SP<br>CEP: 00000-000</p>
+                <a href="https://maps.google.com" target="_blank" style="color: var(--cor-primaria); font-weight: 600; margin-top: 10px; display: inline-block;">
+                    <i class="fas fa-directions"></i> Ver no Google Maps
+                </a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p><i class="fas fa-phone"></i> (11) 99999-9999</p>
+                <p><i class="fas fa-envelope"></i> contato@padaria.com.br</p>
+                <p><i class="fab fa-whatsapp"></i> (11) 98888-8888</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Padaria Artesanal. Todos os direitos reservados.</p>
+            <p style="margin-top: 5px; font-size: 0.9rem;">
+                <a href="politica.html" style="color: var(--cor-terciaria);">Política de Privacidade</a> | 
+                <a href="termos.html" style="color: var(--cor-terciaria);">Termos de Uso</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- BOTÕES FLUTUANTES -->
+    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer um pedido." target="_blank" class="whatsapp-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <div class="scroll-top" id="scrollTop" onclick="scrollToTop()" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </div>  
+    <script src="script.js"></script>
+</body>
+</html>

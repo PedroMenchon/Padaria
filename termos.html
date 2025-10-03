@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Termos de Uso do site da Padaria Artesanal">
+    <title>Termos de Uso - Padaria Artesanal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --cor-primaria: #D4A574;
+            --cor-secundaria: #8B6F47;
+            --cor-terciaria: #F5E6D3;
+            --cor-texto: #3E2723;
+            --cor-branco: #FFFFFF;
+            --cor-fundo: #FFF8F0;
+            --cor-hover: #B8935F;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--cor-texto);
+            background-color: var(--cor-fundo);
+            line-height: 1.6;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: var(--cor-branco);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1.5rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--cor-primaria);
+            text-decoration: none;
+        }
+
+        .btn-voltar {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: var(--cor-primaria);
+            color: var(--cor-branco);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-voltar:hover {
+            background: var(--cor-hover);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 5%;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--cor-secundaria);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .data-atualizacao {
+            color: var(--cor-primaria);
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--cor-secundaria);
+            font-size: 1.8rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--cor-terciaria);
+        }
+
+        h3 {
+            color: var(--cor-primaria);
+            font-size: 1.2rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+        }
+
+        strong {
+            color: var(--cor-secundaria);
+            font-weight: 600;
+        }
+
+        .destaque {
+            background: var(--cor-terciaria);
+            padding: 1.5rem;
+            border-left: 4px solid var(--cor-primaria);
+            border-radius: 5px;
+            margin: 2rem 0;
+        }
+
+        .agradecimento {
+            background: linear-gradient(135deg, var(--cor-primaria), var(--cor-hover));
+            color: var(--cor-branco);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .agradecimento h3 {
+            color: var(--cor-branco);
+            margin: 0;
+            font-size: 1.5rem;
+        }
+
+        footer {
+            background: var(--cor-secundaria);
+            color: var(--cor-branco);
+            text-align: center;
+            padding: 2rem 5%;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+            color: var(--cor-terciaria);
+        }
+
+        footer a {
+            color: var(--cor-primaria);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--cor-hover);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 2rem 5%;
+            }
+
+            .logo {
+                font-size: 1.4rem;
+            }
+
+            .btn-voltar {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">Padaria Artesanal</a>
+            <a href="index.html" class="btn-voltar">
+                <i class="fas fa-arrow-left"></i> Voltar ao Site
+            </a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Termos de Uso</h1>
+        <p class="data-atualizacao">Última atualização: 02 de outubro de 2025</p>
+
+        <h2>1. Aceitação dos Termos</h2>
+        <p>Ao acessar e utilizar o site da <strong>Padaria Artesanal</strong> ("Site"), você ("Usuário") concorda em cumprir e estar vinculado a estes Termos de Uso. Se você não concordar com qualquer parte destes termos, não utilize nosso Site.</p>
+        <p>Estes termos constituem um acordo legal entre você e a Padaria Artesanal. Ao continuar a navegação, você declara que leu, entendeu e concorda com todos os termos aqui estabelecidos.</p>
+
+        <h2>2. Uso do Site</h2>
+        
+        <h3>2.1 Licença de Uso</h3>
+        <p>Concedemos a você uma licença limitada, não exclusiva, intransferível e revogável para acessar e usar nosso Site para fins pessoais e não comerciais.</p>
+
+        <h3>2.2 Condições de Uso</h3>
+        <p>Ao utilizar nosso Site, você concorda em:</p>
+        <ul>
+            <li>Fornecer informações verdadeiras, precisas, atuais e completas</li>
+            <li>Manter a segurança de suas informações pessoais</li>
+            <li>Utilizar o Site apenas para fins legais e legítimos</li>
+            <li>Não tentar acessar áreas restritas do Site sem autorização</li>
+            <li>Não prejudicar, desabilitar ou sobrecarregar o funcionamento do Site</li>
+            <li>Não utilizar o Site para transmitir vírus, malware ou código malicioso</li>
+            <li>Não coletar dados de outros usuários sem consentimento</li>
+            <li>Não utilizar o Site para atividades fraudulentas, ilegais ou não autorizadas</li>
+        </ul>
+
+        <h3>2.3 Idade Mínima</h3>
+        <p>Ao utilizar nosso Site, você declara ter pelo menos 18 anos de idade ou possuir autorização de um pai ou responsável legal. Não direcionamos intencionalmente nossos serviços a menores de idade.</p>
+
+        <h2>3. Pedidos e Serviços</h2>
+        
+        <h3>3.1 Processo de Pedidos</h3>
+        <ul>
+            <li>Os pedidos realizados através do Site são enviados via WhatsApp para confirmação</li>
+            <li>A submissão de um pedido não garante sua aceitação automática</li>
+            <li>Todos os pedidos estão sujeitos à confirmação de disponibilidade</li>
+            <li>Reservamo-nos o direito de recusar ou cancelar qualquer pedido a nosso exclusivo critério</li>
+            <li>A confirmação final do pedido será feita por nossos atendentes via WhatsApp</li>
+        </ul>
+
+        <h3>3.2 Disponibilidade de Produtos</h3>
+        <p>Fazemos o melhor para manter nosso cardápio atualizado, porém:</p>
+        <ul>
+            <li>A disponibilidade de produtos pode variar diariamente</li>
+            <li>Produtos artesanais são produzidos em quantidades limitadas</li>
+            <li>Reservamo-nos o direito de descontinuar produtos sem aviso prévio</li>
+            <li>Algumas receitas podem sofrer pequenas alterações sazonais</li>
+        </ul>
+
+        <h3>3.3 Preços e Pagamento</h3>
+        <ul>
+            <li>Os preços não são exibidos no Site e devem ser consultados diretamente conosco</li>
+            <li>Todos os preços estão sujeitos a alterações sem aviso prévio</li>
+            <li>O valor final será informado no momento da confirmação do pedido</li>
+            <li>As formas de pagamento aceitas serão informadas no ato do pedido</li>
+            <li>Promoções e descontos têm validade limitada e condições específicas</li>
+        </ul>
+
+        <h3>3.4 Cancelamentos e Alterações</h3>
+        <ul>
+            <li>Pedidos podem ser cancelados antes da confirmação sem custos</li>
+            <li>Após confirmação, cancelamentos estão sujeitos à nossa política específica</li>
+            <li>Entre em contato o mais rápido possível para solicitar cancelamentos ou alterações</li>
+            <li>Pedidos de produtos personalizados podem ter restrições de cancelamento</li>
+            <li>Reservamo-nos o direito de cancelar pedidos em caso de circunstâncias excepcionais</li>
+        </ul>
+
+        <div class="destaque">
+            <strong>Importante:</strong> Para produtos personalizados (bolos decorados, encomendas especiais), podem ser aplicadas políticas de cancelamento específicas que serão informadas no momento do pedido.
+        </div>
+
+        <h2>4. Propriedade Intelectual</h2>
+        <p>Todo o conteúdo presente neste Site, incluindo mas não limitado a:</p>
+        <ul>
+            <li>Textos, artigos e descrições</li>
+            <li>Imagens, fotografias e ilustrações</li>
+            <li>Logotipos, marcas e identidade visual</li>
+            <li>Design, layout e código-fonte</li>
+            <li>Vídeos e conteúdo multimídia</li>
+            <li>Receitas e informações de produtos</li>
+        </ul>
+        <p>É de propriedade exclusiva da Padaria Artesanal ou de seus licenciadores e está protegido por leis de direitos autorais, marcas registradas e outras leis de propriedade intelectual.</p>
+        
+        <h3>4.1 Uso Proibido</h3>
+        <p>É expressamente proibido:</p>
+        <ul>
+            <li>Copiar, reproduzir ou distribuir qualquer conteúdo sem autorização prévia por escrito</li>
+            <li>Usar o conteúdo para fins comerciais sem permissão</li>
+            <li>Modificar, criar trabalhos derivados ou fazer engenharia reversa</li>
+            <li>Remover avisos de direitos autorais ou marcas registradas</li>
+            <li>Usar nosso nome, logotipo ou marca de forma não autorizada</li>
+        </ul>
+
+        <h2>5. Informações do Cardápio</h2>
+        <p>Nos esforçamos para fornecer informações precisas sobre nossos produtos, no entanto:</p>
+        <ul>
+            <li>As descrições são fornecidas de boa-fé e podem conter pequenas variações</li>
+            <li>Imagens são ilustrativas e podem diferir ligeiramente do produto final</li>
+            <li>Cores, tamanhos e apresentações podem variar</li>
+            <li>Ingredientes podem sofrer alterações devido à disponibilidade ou melhorias nas receitas</li>
+            <li>Não garantimos a exatidão absoluta de todas as informações nutricionais</li>
+        </ul>
+
+        <div class="destaque">
+            <strong>Alergias e Restrições Alimentares:</strong> Se você possui alergias ou restrições alimentares, entre em contato conosco antes de fazer seu pedido. Embora tomemos cuidados, nossos produtos podem conter ou ter tido contato com alérgenos comuns.
+        </div>
+
+        <h2>6. Responsabilidades</h2>
+        
+        <h3>6.1 Nossas Responsabilidades</h3>
+        <p>Comprometemo-nos a:</p>
+        <ul>
+            <li>Manter o Site funcionando adequadamente sempre que possível</li>
+            <li>Fornecer produtos de qualidade e seguros para consumo</li>
+            <li>Atender pedidos de forma eficiente e profissional</li>
+            <li>Proteger seus dados pessoais conforme nossa Política de Privacidade</li>
+            <li>Cumprir todas as normas sanitárias e de segurança alimentar</li>
+            <li>Responder prontamente a dúvidas e reclamações</li>
+        </ul>
+
+        <h3>6.2 Suas Responsabilidades</h3>
+        <p>Como usuário, você é responsável por:</p>
+        <ul>
+            <li>Fornecer informações corretas e atualizadas</li>
+            <li>Manter a confidencialidade de suas informações de contato</li>
+            <li>Informar alergias e restrições alimentares antes do pedido</li>
+            <li>Verificar os produtos no momento do recebimento</li>
+            <li>Armazenar adequadamente os produtos adquiridos</li>
+            <li>Usar o Site de acordo com estes Termos de Uso</li>
+        </ul>
+
+        <h3>6.3 Limitação de Responsabilidade</h3>
+        <p>Na extensão máxima permitida por lei, não nos responsabilizamos por:</p>
+        <ul>
+            <li>Interrupções temporárias ou falhas técnicas no Site</li>
+            <li>Erros, imprecisões ou omissões no conteúdo</li>
+            <li>Danos indiretos, consequenciais ou punitivos</li>
+            <li>Perda de lucros, dados ou oportunidades de negócio</li>
+            <li>Conteúdo, práticas ou políticas de sites de terceiros vinculados</li>
+            <li>Ações de terceiros ou eventos fora de nosso controle razoável</li>
+            <li>Uso inadequado ou armazenamento impróprio dos produtos</li>
+        </ul>
+
+        <h3>6.4 Isenção de Garantias</h3>
+        <p>O Site e seu conteúdo são fornecidos "no estado em que se encontram" e "conforme disponíveis", sem garantias de qualquer tipo, expressas ou implícitas.</p>
+
+        <h2>7. Links para Sites de Terceiros</h2>
+        <p>Nosso Site pode conter links para sites externos, incluindo:</p>
+        <ul>
+            <li>Google Maps (para localização)</li>
+            <li>WhatsApp (para comunicação)</li>
+            <li>Redes sociais (Instagram, Facebook)</li>
+            <li>Outros serviços de terceiros</li>
+        </ul>
+        <p>Estes links são fornecidos apenas para conveniência. Não controlamos, endossamos ou assumimos responsabilidade pelo conteúdo, políticas de privacidade ou práticas desses sites.</p>
+
+        <h2>8. Privacidade e Proteção de Dados</h2>
+        <p>O tratamento de seus dados pessoais é regido por nossa <a href="politica-de-privacidade.html" style="color: var(--cor-primaria); text-decoration: underline;">Política de Privacidade</a>, que faz parte integrante destes Termos de Uso.</p>
+        <p>Ao utilizar nosso Site, você também concorda com os termos da Política de Privacidade.</p>
+
+        <h2>9. Modificações dos Termos</h2>
+        <p>Reservamo-nos o direito de modificar, atualizar ou alterar estes Termos de Uso a qualquer momento, a nosso exclusivo critério. As alterações entrarão em vigor imediatamente após sua publicação no Site.</p>
+        <p>É sua responsabilidade revisar periodicamente estes termos. O uso continuado do Site após alterações constitui aceitação dos novos termos.</p>
+        <p>Alterações significativas serão comunicadas através de:</p>
+        <ul>
+            <li>Aviso destacado no Site</li>
+            <li>E-mail (se você tiver fornecido)</li>
+            <li>Notificação via WhatsApp</li>
+        </ul>
+
+        <h2>10. Rescisão</h2>
+        <p>Podemos, a nosso critério e sem aviso prévio:</p>
+        <ul>
+            <li>Suspender ou encerrar seu acesso ao Site</li>
+            <li>Remover ou desabilitar qualquer conteúdo</li>
+            <li>Recusar qualquer pedido ou serviço</li>
+        </ul>
+        <p>Isso pode ocorrer se você violar estes Termos de Uso ou se considerarmos que seu uso do Site pode causar danos a nós ou a terceiros.</p>
+
+        <h2>11. Lei Aplicável e Jurisdição</h2>
+        <p>Estes Termos de Uso são regidos e interpretados de acordo com as leis da República Federativa do Brasil.</p>
+        <p>Qualquer disputa, controvérsia ou reclamação decorrente destes termos será resolvida no foro da comarca de <strong>[Sua Cidade/SP]</strong>, com exclusão de qualquer outro, por mais privilegiado que seja.</p>
+
+        <h2>12. Disposições Gerais</h2>
+        
+        <h3>12.1 Acordo Integral</h3>
+        <p>Estes Termos de Uso, juntamente com nossa Política de Privacidade, constituem o acordo integral entre você e a Padaria Artesanal sobre o uso do Site.</p>
+
+        <h3>12.2 Divisibilidade</h3>
+        <p>Se qualquer disposição destes termos for considerada inválida ou inexequível por um tribunal competente, as demais disposições permanecerão válidas e em pleno vigor.</p>
+
+        <h3>12.3 Renúncia</h3>
+        <p>O não exercício ou aplicação de qualquer direito ou disposição destes termos não constituirá renúncia a tal direito ou disposição.</p>
+
+        <h3>12.4 Cessão</h3>
+        <p>Você não pode ceder ou transferir estes Termos de Uso sem nosso consentimento prévio por escrito. Podemos ceder nossos direitos e obrigações a qualquer momento.</p>
+
+        <h3>12.5 Títulos</h3>
+        <p>Os títulos das seções são apenas para referência e não afetam a interpretação destes termos.</p>
+
+        <h2>13. Código de Defesa do Consumidor</h2>
+        <p>Nada nestes Termos de Uso exclui ou limita quaisquer direitos que você possa ter como consumidor sob o Código de Defesa do Consumidor brasileiro (Lei nº 8.078/90) ou outras leis aplicáveis.</p>
+        <p>Em caso de conflito entre estes termos e o Código de Defesa do Consumidor, prevalecerão as disposições do Código.</p>
+
+        <h2>14. Reclamações e Resolução de Disputas</h2>
+        <p>Se você tiver alguma reclamação ou insatisfação:</p>
+        <ol style="margin-left: 2rem;">
+            <li>Entre em contato conosco primeiro através dos canais indicados abaixo</li>
+            <li>Tentaremos resolver a questão de forma amigável em até 15 dias úteis</li>
+            <li>Se não conseguirmos resolver, você pode recorrer aos órgãos de defesa do consumidor (Procon)</li>
+            <li>Como último recurso, a questão pode ser levada ao Poder Judiciário</li>
+        </ol>
+
+        <h2>15. Contato</h2>
+        <p>Para dúvidas, sugestões ou reclamações sobre estes Termos de Uso:</p>
+        <p>
+            <strong>Padaria Artesanal</strong><br>
+            <strong>CNPJ:</strong> 00.000.000/0001-00<br>
+            <strong>Endereço:</strong> Rua das Flores, 123 - Centro - Sua Cidade/SP - CEP: 00000-000<br>
+            <strong>E-mail:</strong> contato@padaria.com.br<br>
+            <strong>Telefone:</strong> (11) 99999-9999<br>
+            <strong>WhatsApp:</strong> (11) 98888-8888<br>
+            <strong>Horário de atendimento:</strong> Segunda a Sexta, 8h às 18h
+        </p>
+
+        <div class="agradecimento">
+            <h3><i class="fas fa-heart"></i> Obrigado por escolher a Padaria Artesanal!</h3>
+            <p style="margin-top: 1rem; margin-bottom: 0; color: var(--cor-branco);">
+                Estamos comprometidos em oferecer a melhor experiência e os produtos mais deliciosos para você.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>Padaria Artesanal</strong></p>
+        <p>&copy; 2025 Padaria Artesanal. Todos os direitos reservados.</p>
+        <p>
+            <a href="index.html">Voltar ao Site</a> | 
+            <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        </p>
+    </footer>
+</body>
+</html>
